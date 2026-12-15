@@ -4,7 +4,7 @@
     "homepage": "https://github.com/CM-idea/SnowAir",
     "license": "Apache-2.0",
     "url": "https://github.com/CM-idea/SnowAir/releases/download/v0.1.33-lite/SnowAir-Lite.exe",
-    "hash": { "mode": "extractor" },
+    "hash": "aff3a29f3114fc1dd252014f171887fbf1775dc641a74b441a4b0a152845843d",
     "bin": [["SnowAir-Lite.exe", "snowair"]],
     "shortcuts": [["SnowAir-Lite.exe", "SnowAir"]],
     "checkver": {
@@ -13,6 +13,7 @@
         "regex": "v(\\d+(?:\\.\\d+)+)-lite"
     },
     "autoupdate": {
-        "url": "https://github.com/CM-idea/SnowAir/releases/download/v$version-lite/SnowAir-Lite.exe"
+        "url": "https://github.com/CM-idea/SnowAir/releases/download/v$version-lite/SnowAir-Lite.exe",
+        "hash": { "mode": "extractor" }
     }
 }
