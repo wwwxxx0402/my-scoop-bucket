@@ -1,0 +1,18 @@
+{
+    "version": "0.1.33",
+    "description": "Lightweight screenshot, scrolling capture, recording and pin tool for Windows.",
+    "homepage": "https://github.com/CM-idea/SnowAir",
+    "license": "Apache-2.0",
+    "url": "https://github.com/CM-idea/SnowAir/releases/download/v0.1.33-lite/SnowAir-Lite.exe",
+    "hash": { "mode": "extractor" },
+    "bin": [["SnowAir-Lite.exe", "snowair"]],
+    "shortcuts": [["SnowAir-Lite.exe", "SnowAir"]],
+    "checkver": {
+        "github": "https://api.github.com/repos/CM-idea/SnowAir/releases",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "v(\\d+(?:\\.\\d+)+)-lite"
+    },
+    "autoupdate": {
+        "url": "https://github.com/CM-idea/SnowAir/releases/download/v$version-lite/SnowAir-Lite.exe"
+    }
+}
