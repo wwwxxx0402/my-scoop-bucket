@@ -7,6 +7,8 @@
     "hash": "aff3a29f3114fc1dd252014f171887fbf1775dc641a74b441a4b0a152845843d",
     "bin": [["SnowAir-Lite.exe", "snowair"]],
     "shortcuts": [["SnowAir-Lite.exe", "SnowAir"]],
+    "post_install": "New-Item -ItemType File -Path \"$dir\\config.json\" -Force | Out-Null",
+    "persist": "config.json",
     "checkver": {
         "github": "https://api.github.com/repos/CM-idea/SnowAir/releases",
         "jsonpath": "$[?(@.prerelease == false)].tag_name",
