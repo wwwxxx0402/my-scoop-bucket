@@ -10,12 +10,10 @@
     "pre_install": "New-Item -ItemType File -Path \"$dir\\config.json\" -Force | Out-Null",
     "persist": "config.json",
     "checkver": {
-        "github": "https://api.github.com/repos/CM-idea/SnowAir/releases",
-        "jsonpath": "$[?(@.prerelease == false)].tag_name",
-        "regex": "v(\\d+(?:\\.\\d+)+)-lite"
+        "github": "https://api.github.com/repos/CM-idea/SnowAir/releases/latest",
+        "regex": "v([\\d.]+)-lite"
     },
     "autoupdate": {
-        "url": "https://github.com/CM-idea/SnowAir/releases/download/v$version-lite/SnowAir-Lite.exe",
-        "hash": { "mode": "extractor" }
+        "url": "https://github.com/CM-idea/SnowAir/releases/download/v$version-lite/SnowAir-Lite.exe"
     }
 }
